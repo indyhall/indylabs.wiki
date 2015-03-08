@@ -3,3 +3,4 @@
 * Brent Schooley - Web, Mobile, APIs
 * Chris Stamper - iOS, Mobile
 * Hareesh Chandrupatla - ?
+* Daniel Beck - Documentation, Physical Computing
