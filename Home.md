@@ -14,7 +14,7 @@
 
 * Exploring and testing means of consolidating Indy Hall's data to a single source (probably a Wordpress installation)
 
-### Misc Goals
+### On the Table
 
 * A non-manual check in system
 * A new [Indyhall.org](http://indyhall.org) website
