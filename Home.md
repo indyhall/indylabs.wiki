@@ -14,6 +14,8 @@
 
 * Exploring and testing means of consolidating Indy Hall's data to a single source (probably a Wordpress installation)
 
+* Consolidate Indy Hall projects to Github.
+
 ### On the Table
 
 * A non-manual check in system
