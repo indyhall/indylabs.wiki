@@ -5,3 +5,4 @@
 * Hareesh Chandrupatla - ?
 * Daniel Beck - Documentation, Physical Computing
 * Mike Zornek - iOS, Web
+* Finn - Interest in Wordpress, specifically hello.indyhall.org
