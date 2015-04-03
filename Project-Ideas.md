@@ -3,3 +3,4 @@
 * Indy Hall mobile app
 * Indy Hall check-in system
 * Ideas repository for everyone (not Github)
+* Indy Analytics
